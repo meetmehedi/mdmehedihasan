@@ -1147,14 +1147,29 @@
     .footer-mid {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      padding: 28px 0 24px;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 28px 0 26px;
     }
 
     .footer-mid h2 {
       font-size: clamp(1.8rem, 4vw, 3rem);
       font-weight: 800;
       letter-spacing: -0.04em;
+    }
+
+    .footer-quote {
+      margin-top: 8px;
+      font-family: var(--font-mono);
+      font-size: clamp(0.8rem, 1.3vw, 0.94rem);
+      font-style: italic;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+    }
+
+    .footer-quote span {
+      color: var(--accent);
     }
 
     .back-top {
@@ -2502,7 +2517,10 @@
       </div>
 
       <div class="footer-mid">
-        <h2>See you around.</h2>
+        <div>
+          <h2>See you around.</h2>
+          <p class="footer-quote">“I taught the machine to learn… <span>the machine taught me everything else.</span>”</p>
+        </div>
         <a href="#hero-stage" class="back-top">Back to top ↑</a>
       </div>
     </div>
